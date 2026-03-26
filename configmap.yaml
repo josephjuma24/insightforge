@@ -1,0 +1,31 @@
+# ─────────────────────────────────────────────────────────────
+# InsightForge — ConfigMap (app configuration)
+# ─────────────────────────────────────────────────────────────
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: insightforge-config
+  namespace: default
+  labels:
+    app: insightforge
+data:
+  # Streamlit server settings
+  STREAMLIT_SERVER_PORT: "8501"
+  STREAMLIT_SERVER_ADDRESS: "0.0.0.0"
+  STREAMLIT_SERVER_HEADLESS: "true"
+  STREAMLIT_SERVER_MAX_UPLOAD_SIZE: "200"
+  STREAMLIT_BROWSER_GATHER_USAGE_STATS: "false"
+  STREAMLIT_SERVER_ENABLE_CORS: "false"
+
+  # App settings
+  APP_NAME: "InsightForge"
+  APP_VERSION: "1.0.0"
+  UPLOAD_DIR: "/data/uploads"
+  MAX_ROWS_DISPLAY: "50000"
+  HEALTH_PORT: "8502"
+
+  # Analytics settings
+  DEFAULT_SAMPLE_SIZE: "50000"
+  OUTLIER_IQR_MULTIPLIER: "1.5"
+  CORRELATION_THRESHOLD: "0.75"
+  MISSING_WARN_THRESHOLD: "0.20"

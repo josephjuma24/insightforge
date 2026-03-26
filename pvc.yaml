@@ -1,0 +1,20 @@
+# ─────────────────────────────────────────────────────────────
+# InsightForge — Persistent Volume Claim
+# Stores uploaded datasets across pod restarts
+# ─────────────────────────────────────────────────────────────
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: insightforge-pvc
+  namespace: default
+  labels:
+    app: insightforge
+spec:
+  accessModes:
+    - ReadWriteOnce              # Single node read/write (sufficient for 1 replica)
+  resources:
+    requests:
+      storage: 2Gi               # 2 GB for uploaded datasets
+  storageClassName: standard     # Minikube's default StorageClass
+  # For production clusters, replace 'standard' with your preferred
+  # StorageClass: gp3 (AWS EKS), premium-rwo (GKE), managed-premium (AKS)

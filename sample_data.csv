@@ -1,0 +1,101 @@
+date,category,region,product,revenue,units_sold,discount_pct,customer_rating,profit_margin,return_rate,salesperson
+2022-01-01,Electronics,North,Laptop,2850.00,3,5.0,4.5,0.312,0.021,Alice
+2022-01-02,Clothing,South,Jacket,420.50,7,12.5,3.8,0.245,0.085,Bob
+2022-01-03,Food,East,Coffee Beans,185.75,25,0.0,4.9,0.510,0.005,Carol
+2022-01-04,Sports,West,Running Shoes,675.20,4,8.0,4.2,0.285,0.042,Dave
+2022-01-05,Books,Central,Data Science,125.00,10,0.0,4.7,0.420,0.010,Alice
+2022-01-06,Electronics,South,Smartphone,3200.00,2,3.0,4.6,0.280,0.018,Bob
+2022-01-07,Clothing,East,T-Shirt,180.00,20,15.0,3.5,0.320,0.095,Carol
+2022-01-08,Food,North,Organic Tea,95.50,18,0.0,4.8,0.550,0.003,Dave
+2022-01-09,Sports,Central,Yoga Mat,215.00,5,0.0,4.4,0.380,0.025,Alice
+2022-01-10,Books,West,Fiction Novel,88.00,8,5.0,4.1,0.450,0.012,Bob
+2022-01-11,Electronics,North,Headphones,1100.00,6,10.0,4.3,0.275,0.035,Carol
+2022-01-12,Clothing,South,Dress,350.00,9,20.0,3.9,0.230,0.110,Dave
+2022-01-13,Food,East,Protein Powder,310.00,12,0.0,4.6,0.480,0.008,Alice
+2022-01-14,Sports,West,Tennis Racket,520.00,3,0.0,4.5,0.310,0.015,Bob
+2022-01-15,Books,Central,History Book,145.00,11,0.0,4.3,0.410,0.009,Carol
+2022-01-16,Electronics,South,Tablet,1850.00,4,7.0,4.4,0.265,0.028,Dave
+2022-01-17,Clothing,East,Jeans,280.00,14,10.0,3.7,0.255,0.078,Alice
+2022-01-18,Food,North,Olive Oil,125.00,22,0.0,4.7,0.520,0.004,Bob
+2022-01-19,Sports,Central,Cycling Gloves,95.00,8,0.0,4.2,0.360,0.020,Carol
+2022-01-20,Books,West,Python Programming,165.00,13,5.0,4.8,0.430,0.007,Dave
+2022-01-21,Electronics,North,Smart Watch,980.00,7,5.0,4.2,0.290,0.030,Alice
+2022-01-22,Clothing,South,Coat,620.00,5,25.0,3.6,0.210,0.130,Bob
+2022-01-23,Food,East,Green Tea,72.00,30,0.0,4.9,0.560,0.002,Carol
+2022-01-24,Sports,West,Swimming Goggles,88.00,9,0.0,4.3,0.370,0.018,Dave
+2022-01-25,Books,Central,Business Strategy,195.00,6,0.0,4.6,0.440,0.011,Alice
+2022-01-26,Electronics,South,Monitor,1650.00,3,8.0,4.5,0.270,0.022,Bob
+2022-01-27,Clothing,East,Hoodie,225.00,16,12.0,4.0,0.260,0.068,Carol
+2022-01-28,Food,North,Kombucha,88.50,20,0.0,4.5,0.530,0.006,Dave
+2022-01-29,Sports,Central,Basketball,145.00,7,0.0,4.1,0.355,0.023,Alice
+2022-01-30,Books,West,Machine Learning,210.00,9,5.0,4.7,0.425,0.008,Bob
+2022-02-01,Electronics,North,Keyboard,320.00,11,0.0,4.4,0.305,0.019,Carol
+2022-02-02,Clothing,South,Skirt,165.00,18,15.0,3.8,0.240,0.092,Dave
+2022-02-03,Food,East,Almonds,142.00,28,0.0,4.6,0.490,0.004,Alice
+2022-02-04,Sports,West,Dumbbells,380.00,6,0.0,4.3,0.330,0.016,Bob
+2022-02-05,Books,Central,Philosophy,115.00,7,0.0,4.4,0.445,0.013,Carol
+2022-02-06,Electronics,South,Webcam,285.00,8,5.0,4.1,0.295,0.032,Dave
+2022-02-07,Clothing,East,Blouse,195.00,12,10.0,3.9,0.250,0.082,Alice
+2022-02-08,Food,North,Dark Chocolate,98.00,35,0.0,4.8,0.545,0.003,Bob
+2022-02-09,Sports,Central,Jump Rope,55.00,14,0.0,4.2,0.375,0.022,Carol
+2022-02-10,Books,West,Art History,175.00,5,0.0,4.5,0.435,0.010,Dave
+2022-02-11,Electronics,North,External SSD,680.00,9,5.0,4.6,0.285,0.025,Alice
+2022-02-12,Clothing,South,Scarf,115.00,22,20.0,3.7,0.225,0.105,Bob
+2022-02-13,Food,East,Quinoa,88.00,26,0.0,4.7,0.515,0.005,Carol
+2022-02-14,Sports,West,Foam Roller,145.00,10,0.0,4.4,0.365,0.017,Dave
+2022-02-15,Books,Central,Psychology,155.00,8,5.0,4.6,0.415,0.009,Alice
+2022-02-16,Electronics,South,Microphone,420.00,5,8.0,4.3,0.275,0.028,Bob
+2022-02-17,Clothing,East,Shorts,135.00,19,10.0,3.8,0.265,0.072,Carol
+2022-02-18,Food,North,Greek Yogurt,65.00,40,0.0,4.9,0.555,0.002,Dave
+2022-02-19,Sports,Central,Resistance Bands,75.00,15,0.0,4.3,0.380,0.021,Alice
+2022-02-20,Books,West,Economics,185.00,6,0.0,4.5,0.420,0.011,Bob
+2022-03-01,Electronics,North,Laptop,2950.00,4,5.0,4.6,0.318,0.020,Carol
+2022-03-02,Clothing,South,Jacket,445.00,8,12.0,3.9,0.250,0.082,Dave
+2022-03-03,Food,East,Coffee Beans,192.00,28,0.0,4.8,0.505,0.004,Alice
+2022-03-04,Sports,West,Running Shoes,695.00,5,7.0,4.3,0.290,0.040,Bob
+2022-03-05,Books,Central,Data Science,128.00,12,0.0,4.8,0.425,0.009,Carol
+2022-03-06,Electronics,South,Smartphone,3350.00,3,2.0,4.7,0.285,0.017,Dave
+2022-03-07,Clothing,East,T-Shirt,195.00,22,14.0,3.6,0.325,0.090,Alice
+2022-03-08,Food,North,Organic Tea,98.00,20,0.0,4.9,0.555,0.003,Bob
+2022-03-09,Sports,Central,Yoga Mat,225.00,6,0.0,4.5,0.385,0.023,Carol
+2022-03-10,Books,West,Fiction Novel,92.00,9,5.0,4.2,0.455,0.011,Dave
+2022-03-11,Electronics,North,Headphones,1150.00,7,8.0,4.4,0.280,0.033,Alice
+2022-03-12,Clothing,South,Dress,375.00,10,18.0,4.0,0.235,0.105,Bob
+2022-03-13,Food,East,Protein Powder,325.00,14,0.0,4.7,0.485,0.007,Carol
+2022-03-14,Sports,West,Tennis Racket,540.00,4,0.0,4.6,0.315,0.014,Dave
+2022-03-15,Books,Central,History Book,148.00,12,0.0,4.4,0.415,0.008,Alice
+2022-03-16,Electronics,South,Tablet,1920.00,5,6.0,4.5,0.270,0.026,Bob
+2022-03-17,Clothing,East,Jeans,295.00,15,9.0,3.8,0.260,0.075,Carol
+2022-03-18,Food,North,Olive Oil,128.00,24,0.0,4.8,0.525,0.004,Dave
+2022-03-19,Sports,Central,Cycling Gloves,98.00,9,0.0,4.3,0.365,0.019,Alice
+2022-03-20,Books,West,Python Programming,168.00,14,5.0,4.9,0.435,0.006,Bob
+2022-04-01,Electronics,North,Smart Watch,1020.00,8,4.0,4.3,0.295,0.028,Carol
+2022-04-02,Clothing,South,Coat,650.00,6,22.0,3.7,0.215,0.125,Dave
+2022-04-03,Food,East,Green Tea,75.00,32,0.0,4.9,0.565,0.002,Alice
+2022-04-04,Sports,West,Swimming Goggles,92.00,10,0.0,4.4,0.375,0.016,Bob
+2022-04-05,Books,Central,Business Strategy,202.00,7,0.0,4.7,0.445,0.010,Carol
+2022-04-06,Electronics,South,Monitor,1720.00,4,7.0,4.6,0.275,0.021,Dave
+2022-04-07,Clothing,East,Hoodie,240.00,17,11.0,4.1,0.265,0.065,Alice
+2022-04-08,Food,North,Kombucha,92.00,22,0.0,4.6,0.535,0.005,Bob
+2022-04-09,Sports,Central,Basketball,152.00,8,0.0,4.2,0.360,0.022,Carol
+2022-04-10,Books,West,Machine Learning,218.00,10,5.0,4.8,0.430,0.007,Dave
+2022-04-11,Electronics,North,Keyboard,335.00,12,0.0,4.5,0.310,0.018,Alice
+2022-04-12,Clothing,South,Skirt,172.00,20,14.0,3.9,0.245,0.088,Bob
+2022-04-13,Food,East,Almonds,148.00,30,0.0,4.7,0.495,0.004,Carol
+2022-04-14,Sports,West,Dumbbells,395.00,7,0.0,4.4,0.335,0.015,Dave
+2022-04-15,Books,Central,Philosophy,118.00,8,0.0,4.5,0.450,0.012,Alice
+2022-04-16,Electronics,South,Webcam,298.00,9,4.0,4.2,0.300,0.030,Bob
+2022-04-17,Clothing,East,Blouse,205.00,13,9.0,4.0,0.255,0.078,Carol
+2022-04-18,Food,North,Dark Chocolate,102.00,38,0.0,4.9,0.550,0.002,Dave
+2022-04-19,Sports,Central,Jump Rope,58.00,16,0.0,4.3,0.380,0.020,Alice
+2022-04-20,Books,West,Art History,182.00,6,0.0,4.6,0.440,0.009,Bob
+2022-05-01,Electronics,North,External SSD,720.00,10,4.0,4.7,0.290,0.024,Carol
+2022-05-02,Clothing,South,Scarf,122.00,24,18.0,3.8,0.230,0.100,Dave
+2022-05-03,Food,East,Quinoa,92.00,28,0.0,4.8,0.520,0.004,Alice
+2022-05-04,Sports,West,Foam Roller,152.00,11,0.0,4.5,0.370,0.016,Bob
+2022-05-05,Books,Central,Psychology,162.00,9,5.0,4.7,0.420,0.008,Carol
+2022-05-06,Electronics,South,Microphone,445.00,6,7.0,4.4,0.280,0.026,Dave
+2022-05-07,Clothing,East,Shorts,142.00,21,9.0,3.9,0.270,0.068,Alice
+2022-05-08,Food,North,Greek Yogurt,68.00,44,0.0,4.9,0.560,0.002,Bob
+2022-05-09,Sports,Central,Resistance Bands,78.00,17,0.0,4.4,0.385,0.019,Carol
+2022-05-10,Books,West,Economics,192.00,7,0.0,4.6,0.425,0.010,Dave

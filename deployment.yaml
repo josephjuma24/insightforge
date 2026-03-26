@@ -1,0 +1,98 @@
+# ─────────────────────────────────────────────────────────────
+# InsightForge — Kubernetes Deployment
+# ─────────────────────────────────────────────────────────────
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: insightforge
+  namespace: default
+  labels:
+    app: insightforge
+    version: "1.0"
+    tier: frontend
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: insightforge
+  template:
+    metadata:
+      labels:
+        app: insightforge
+        version: "1.0"
+    spec:
+      containers:
+        - name: insightforge
+          image: insightforge:latest
+          imagePullPolicy: Never          # Use local Minikube image
+          ports:
+            - name: streamlit
+              containerPort: 8501
+              protocol: TCP
+            - name: healthz
+              containerPort: 8502
+              protocol: TCP
+
+          # Resource requests/limits for responsible scheduling
+          resources:
+            requests:
+              memory: "512Mi"
+              cpu: "250m"
+            limits:
+              memory: "2Gi"
+              cpu: "1000m"
+
+          # Environment variables from ConfigMap
+          envFrom:
+            - configMapRef:
+                name: insightforge-config
+
+          # Mount persistent storage for uploads
+          volumeMounts:
+            - name: upload-storage
+              mountPath: /data/uploads
+
+          # Liveness probe — restarts container if app hangs
+          livenessProbe:
+            httpGet:
+              path: /_stcore/health
+              port: 8501
+            initialDelaySeconds: 45
+            periodSeconds: 30
+            timeoutSeconds: 10
+            failureThreshold: 3
+            successThreshold: 1
+
+          # Readiness probe — controls traffic routing
+          readinessProbe:
+            httpGet:
+              path: /_stcore/health
+              port: 8501
+            initialDelaySeconds: 30
+            periodSeconds: 10
+            timeoutSeconds: 5
+            failureThreshold: 3
+            successThreshold: 1
+
+          # Startup probe — gives extra time on cold start
+          startupProbe:
+            httpGet:
+              path: /_stcore/health
+              port: 8501
+            initialDelaySeconds: 10
+            periodSeconds: 10
+            failureThreshold: 12       # Up to 2 min for startup
+
+      volumes:
+        - name: upload-storage
+          persistentVolumeClaim:
+            claimName: insightforge-pvc
+
+      # Graceful termination
+      terminationGracePeriodSeconds: 30
+
+      # Security context
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 1000
+        fsGroup: 1000
